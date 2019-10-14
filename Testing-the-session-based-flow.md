@@ -25,7 +25,7 @@ This page describes how to test the session-based flow for the FPS Starter Proje
 3. Open `Deploymentmanager/config.json`:
 	1. Replace `YourClient` with `UnityClient`.
 	2. Replace `YourAssembly` with the assembly you uploaded earlier.
-	3. Set the number of session to at least 2 to test connecting to different deployments.
+	3. Set the `NumberOfDeployments` to at least 2 to test connecting to different deployments.
 
 # Run Deployment Manager
 
