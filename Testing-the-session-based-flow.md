@@ -3,19 +3,20 @@ This page describes how to test the session-based flow for the FPS Starter Proje
 # Build Workers
 
 1. Open the FPS Starter Project in Unity.
-2. For both the `FPS-Client` and `FPS-MobileClient` scenes:
-	1. Find the `ClientWorkerConnector` GameObject in the hierarchy.
-	2. In the inspector, find the `Connection State Machine` MonoBehaviour and uncollapse the `Blackboard` field.
-	3. Save the GameObject and Scene.
-3. For the `FPS-SimulatedPlayerCoordinator` scene:
-	1. Find the `SimulatedPlayerCoordinatorWorker` GameObject in the hierarchy.
-	2. Tick the `UseSessionFlow` checkbox.
-	3. Save the Gameobject and Scene.
-4. Open the GDK tools configuration menu (SpatialOS > GDK tools configuration).
-5. Check `Save token to file` and save the configuration.
-6. Generate a dev auth token by selecting: SpatialOS > Dev Authentication Token > Generate Token.
-7. Build all workers for cloud.
-8. Open the Deployment Launcher window (SpatialOS > Deployment Launcher) and upload your assembly. Take note of the name of the assembly.
+1. For both the `FPS-Client` and `FPS-MobileClient` scenes:
+    1. Find the `ClientWorkerConnector` GameObject in the hierarchy.
+    1. In the inspector, find the `Connection State Machine` MonoBehaviour and uncollapse the `Blackboard` field.
+    1. Tick the `UseSessionFlow` checkbox.
+    1. Save the GameObject and Scene.
+1. For the `FPS-SimulatedPlayerCoordinator` scene:
+    1. Find the `SimulatedPlayerCoordinatorWorker` GameObject in the hierarchy.
+    1. Tick the `UseSessionFlow` checkbox.
+    1. Save the Gameobject and Scene.
+1. Open the GDK tools configuration menu (SpatialOS > GDK tools configuration).
+1. Check `Save token to file` and save the configuration.
+1. Generate a dev auth token by selecting: SpatialOS > Dev Authentication Token > Generate Token.
+1. Build all workers for cloud.
+1. Open the Deployment Launcher window (SpatialOS > Deployment Launcher) and upload your assembly. Take note of the name of the assembly.
 
 # Setup Deployment Manager
 
